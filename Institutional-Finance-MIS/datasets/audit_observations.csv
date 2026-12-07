@@ -1,0 +1,151 @@
+﻿observation_id,observation_date,department_id,location_id,area,severity,description,owner_employee_id,target_date,status,closure_date
+AUD0001,2026-03-24,D07,L04,Bank reconciliation,Medium,Illustrative control observation 001; review supporting documentation and evidence.,E0141,2026-04-23,Open,
+AUD0002,2026-03-29,D08,L05,Invoice verification,High,Illustrative control observation 002; review supporting documentation and evidence.,E0135,2026-04-28,Open,
+AUD0003,2026-03-21,D03,L01,Voucher documentation,Medium,Illustrative control observation 003; review supporting documentation and evidence.,E0145,2026-04-20,In progress,
+AUD0004,2025-04-12,D02,L03,Invoice verification,Low,Illustrative control observation 004; review supporting documentation and evidence.,E0109,2025-05-12,Resolved,2025-05-12
+AUD0005,2025-10-15,D05,L03,Advance settlement,Medium,Illustrative control observation 005; review supporting documentation and evidence.,E0064,2025-11-14,Open,
+AUD0006,2025-10-02,D03,L03,Budget control,Low,Illustrative control observation 006; review supporting documentation and evidence.,E0150,2025-11-01,Resolved,2025-10-17
+AUD0007,2026-01-09,D04,L05,Bank reconciliation,Low,Illustrative control observation 007; review supporting documentation and evidence.,E0046,2026-02-08,Open,
+AUD0008,2025-12-04,D04,L01,Invoice verification,Low,Illustrative control observation 008; review supporting documentation and evidence.,E0030,2026-01-03,Resolved,2026-01-04
+AUD0009,2026-01-03,D01,L02,Data quality,High,Illustrative control observation 009; review supporting documentation and evidence.,E0101,2026-02-02,In progress,
+AUD0010,2026-01-14,D03,L02,Data quality,Medium,Illustrative control observation 010; review supporting documentation and evidence.,E0072,2026-02-13,Resolved,2026-01-24
+AUD0011,2026-01-28,D04,L03,Data quality,Low,Illustrative control observation 011; review supporting documentation and evidence.,E0099,2026-02-27,Open,
+AUD0012,2025-07-18,D03,L01,Advance settlement,Medium,Illustrative control observation 012; review supporting documentation and evidence.,E0017,2025-08-17,Resolved,2025-08-10
+AUD0013,2025-05-09,D02,L04,Invoice verification,Medium,Illustrative control observation 013; review supporting documentation and evidence.,E0064,2025-06-08,Open,
+AUD0014,2026-01-25,D07,L03,Invoice verification,High,Illustrative control observation 014; review supporting documentation and evidence.,E0066,2026-02-24,Resolved,2026-02-19
+AUD0015,2026-03-05,D08,L05,Bank reconciliation,Low,Illustrative control observation 015; review supporting documentation and evidence.,E0034,2026-04-04,In progress,
+AUD0016,2025-11-20,D08,L03,Invoice verification,High,Illustrative control observation 016; review supporting documentation and evidence.,E0013,2025-12-20,Resolved,2025-12-26
+AUD0017,2026-03-14,D05,L04,Bank reconciliation,High,Illustrative control observation 017; review supporting documentation and evidence.,E0113,2026-04-13,In progress,
+AUD0018,2025-08-28,D06,L02,Data quality,Medium,Illustrative control observation 018; review supporting documentation and evidence.,E0117,2025-09-27,In progress,
+AUD0019,2025-11-05,D01,L02,Voucher documentation,Low,Illustrative control observation 019; review supporting documentation and evidence.,E0137,2025-12-05,Resolved,2025-11-10
+AUD0020,2025-10-29,D03,L05,Voucher documentation,Low,Illustrative control observation 020; review supporting documentation and evidence.,E0112,2025-11-28,In progress,
+AUD0021,2025-06-30,D01,L05,Invoice verification,Low,Illustrative control observation 021; review supporting documentation and evidence.,E0150,2025-07-30,Open,
+AUD0022,2026-01-05,D04,L03,Budget control,Medium,Illustrative control observation 022; review supporting documentation and evidence.,E0040,2026-02-04,Open,
+AUD0023,2026-01-03,D04,L03,Data quality,High,Illustrative control observation 023; review supporting documentation and evidence.,E0047,2026-02-02,Open,
+AUD0024,2025-05-23,D08,L02,Invoice verification,Medium,Illustrative control observation 024; review supporting documentation and evidence.,E0033,2025-06-22,Resolved,2025-06-07
+AUD0025,2025-12-02,D02,L02,Bank reconciliation,High,Illustrative control observation 025; review supporting documentation and evidence.,E0125,2026-01-01,Open,
+AUD0026,2026-03-31,D08,L03,Bank reconciliation,Low,Illustrative control observation 026; review supporting documentation and evidence.,E0054,2026-04-30,In progress,
+AUD0027,2026-01-01,D05,L04,Voucher documentation,Medium,Illustrative control observation 027; review supporting documentation and evidence.,E0111,2026-01-31,In progress,
+AUD0028,2025-10-13,D07,L05,Data quality,High,Illustrative control observation 028; review supporting documentation and evidence.,E0027,2025-11-12,Resolved,2025-11-05
+AUD0029,2025-05-31,D06,L05,Invoice verification,Low,Illustrative control observation 029; review supporting documentation and evidence.,E0108,2025-06-30,In progress,
+AUD0030,2025-10-04,D05,L05,Data quality,Medium,Illustrative control observation 030; review supporting documentation and evidence.,E0103,2025-11-03,Open,
+AUD0031,2025-11-20,D06,L04,Bank reconciliation,High,Illustrative control observation 031; review supporting documentation and evidence.,E0095,2025-12-20,In progress,
+AUD0032,2026-02-11,D02,L04,Budget control,Medium,Illustrative control observation 032; review supporting documentation and evidence.,E0004,2026-03-13,Resolved,2026-03-10
+AUD0033,2025-12-19,D02,L01,Advance settlement,Low,Illustrative control observation 033; review supporting documentation and evidence.,E0127,2026-01-18,In progress,
+AUD0034,2025-08-22,D06,L04,Budget control,Low,Illustrative control observation 034; review supporting documentation and evidence.,E0115,2025-09-21,In progress,
+AUD0035,2025-07-17,D04,L02,Invoice verification,Medium,Illustrative control observation 035; review supporting documentation and evidence.,E0097,2025-08-16,Open,
+AUD0036,2025-07-28,D04,L03,Data quality,Medium,Illustrative control observation 036; review supporting documentation and evidence.,E0001,2025-08-27,Resolved,2025-09-01
+AUD0037,2025-07-03,D07,L05,Data quality,Medium,Illustrative control observation 037; review supporting documentation and evidence.,E0103,2025-08-02,Open,
+AUD0038,2025-11-01,D01,L05,Voucher documentation,High,Illustrative control observation 038; review supporting documentation and evidence.,E0012,2025-12-01,Resolved,2025-11-26
+AUD0039,2025-04-22,D03,L04,Invoice verification,High,Illustrative control observation 039; review supporting documentation and evidence.,E0139,2025-05-22,Open,
+AUD0040,2025-09-22,D03,L05,Invoice verification,Low,Illustrative control observation 040; review supporting documentation and evidence.,E0107,2025-10-22,In progress,
+AUD0041,2025-10-29,D03,L04,Budget control,Low,Illustrative control observation 041; review supporting documentation and evidence.,E0020,2025-11-28,In progress,
+AUD0042,2025-08-04,D04,L05,Budget control,Low,Illustrative control observation 042; review supporting documentation and evidence.,E0050,2025-09-03,Open,
+AUD0043,2026-02-10,D04,L01,Invoice verification,High,Illustrative control observation 043; review supporting documentation and evidence.,E0024,2026-03-12,In progress,
+AUD0044,2025-06-14,D04,L03,Voucher documentation,Low,Illustrative control observation 044; review supporting documentation and evidence.,E0144,2025-07-14,Resolved,2025-07-05
+AUD0045,2026-02-06,D01,L03,Voucher documentation,High,Illustrative control observation 045; review supporting documentation and evidence.,E0092,2026-03-08,Resolved,2026-03-17
+AUD0046,2026-01-04,D08,L02,Data quality,Medium,Illustrative control observation 046; review supporting documentation and evidence.,E0092,2026-02-03,In progress,
+AUD0047,2025-05-29,D01,L04,Data quality,High,Illustrative control observation 047; review supporting documentation and evidence.,E0059,2025-06-28,In progress,
+AUD0048,2025-09-03,D05,L01,Voucher documentation,Low,Illustrative control observation 048; review supporting documentation and evidence.,E0006,2025-10-03,In progress,
+AUD0049,2025-11-15,D07,L05,Bank reconciliation,High,Illustrative control observation 049; review supporting documentation and evidence.,E0073,2025-12-15,In progress,
+AUD0050,2025-05-23,D05,L01,Bank reconciliation,Medium,Illustrative control observation 050; review supporting documentation and evidence.,E0038,2025-06-22,Resolved,2025-06-05
+AUD0051,2026-01-18,D02,L03,Budget control,Medium,Illustrative control observation 051; review supporting documentation and evidence.,E0113,2026-02-17,Open,
+AUD0052,2026-02-02,D01,L02,Bank reconciliation,Low,Illustrative control observation 052; review supporting documentation and evidence.,E0067,2026-03-04,Resolved,2026-02-21
+AUD0053,2025-07-14,D01,L04,Advance settlement,Low,Illustrative control observation 053; review supporting documentation and evidence.,E0137,2025-08-13,Open,
+AUD0054,2025-10-09,D03,L02,Data quality,Medium,Illustrative control observation 054; review supporting documentation and evidence.,E0059,2025-11-08,Resolved,2025-11-10
+AUD0055,2025-11-04,D06,L03,Advance settlement,Medium,Illustrative control observation 055; review supporting documentation and evidence.,E0100,2025-12-04,Open,
+AUD0056,2025-05-05,D02,L03,Advance settlement,High,Illustrative control observation 056; review supporting documentation and evidence.,E0117,2025-06-04,Open,
+AUD0057,2025-07-28,D06,L04,Bank reconciliation,Low,Illustrative control observation 057; review supporting documentation and evidence.,E0064,2025-08-27,Open,
+AUD0058,2025-10-08,D03,L04,Data quality,Low,Illustrative control observation 058; review supporting documentation and evidence.,E0090,2025-11-07,In progress,
+AUD0059,2025-06-23,D01,L02,Advance settlement,Medium,Illustrative control observation 059; review supporting documentation and evidence.,E0122,2025-07-23,Open,
+AUD0060,2026-03-19,D01,L05,Advance settlement,Low,Illustrative control observation 060; review supporting documentation and evidence.,E0144,2026-04-18,In progress,
+AUD0061,2026-02-15,D08,L04,Budget control,Medium,Illustrative control observation 061; review supporting documentation and evidence.,E0134,2026-03-17,In progress,
+AUD0062,2026-03-11,D07,L01,Invoice verification,Low,Illustrative control observation 062; review supporting documentation and evidence.,E0148,2026-04-10,In progress,
+AUD0063,2025-07-24,D07,L03,Budget control,Medium,Illustrative control observation 063; review supporting documentation and evidence.,E0007,2025-08-23,Open,
+AUD0064,2026-02-03,D04,L01,Advance settlement,Low,Illustrative control observation 064; review supporting documentation and evidence.,E0108,2026-03-05,Open,
+AUD0065,2025-04-08,D03,L05,Voucher documentation,Low,Illustrative control observation 065; review supporting documentation and evidence.,E0078,2025-05-08,Open,
+AUD0066,2026-02-15,D02,L05,Invoice verification,High,Illustrative control observation 066; review supporting documentation and evidence.,E0107,2026-03-17,Open,
+AUD0067,2025-11-08,D08,L03,Voucher documentation,Medium,Illustrative control observation 067; review supporting documentation and evidence.,E0055,2025-12-08,In progress,
+AUD0068,2025-12-31,D07,L03,Bank reconciliation,High,Illustrative control observation 068; review supporting documentation and evidence.,E0102,2026-01-30,Resolved,2026-01-06
+AUD0069,2026-03-31,D04,L04,Invoice verification,Low,Illustrative control observation 069; review supporting documentation and evidence.,E0135,2026-04-30,Open,
+AUD0070,2025-07-01,D06,L01,Budget control,High,Illustrative control observation 070; review supporting documentation and evidence.,E0019,2025-07-31,Resolved,2025-07-12
+AUD0071,2025-09-08,D07,L01,Voucher documentation,Medium,Illustrative control observation 071; review supporting documentation and evidence.,E0051,2025-10-08,In progress,
+AUD0072,2025-07-02,D03,L01,Budget control,Low,Illustrative control observation 072; review supporting documentation and evidence.,E0147,2025-08-01,Resolved,2025-07-13
+AUD0073,2026-01-08,D06,L01,Voucher documentation,Medium,Illustrative control observation 073; review supporting documentation and evidence.,E0146,2026-02-07,Open,
+AUD0074,2025-11-22,D04,L03,Bank reconciliation,Medium,Illustrative control observation 074; review supporting documentation and evidence.,E0102,2025-12-22,Resolved,2025-12-16
+AUD0075,2025-11-10,D01,L01,Voucher documentation,High,Illustrative control observation 075; review supporting documentation and evidence.,E0085,2025-12-10,Resolved,2025-12-17
+AUD0076,2025-09-12,D01,L04,Bank reconciliation,Medium,Illustrative control observation 076; review supporting documentation and evidence.,E0111,2025-10-12,Resolved,2025-09-20
+AUD0077,2025-10-09,D01,L05,Budget control,Medium,Illustrative control observation 077; review supporting documentation and evidence.,E0003,2025-11-08,Resolved,2025-11-14
+AUD0078,2026-03-18,D02,L04,Bank reconciliation,Low,Illustrative control observation 078; review supporting documentation and evidence.,E0123,2026-04-17,In progress,
+AUD0079,2025-10-19,D06,L01,Data quality,Medium,Illustrative control observation 079; review supporting documentation and evidence.,E0035,2025-11-18,Open,
+AUD0080,2025-11-13,D06,L02,Bank reconciliation,High,Illustrative control observation 080; review supporting documentation and evidence.,E0134,2025-12-13,Open,
+AUD0081,2025-06-25,D08,L03,Voucher documentation,Medium,Illustrative control observation 081; review supporting documentation and evidence.,E0132,2025-07-25,Resolved,2025-08-02
+AUD0082,2025-05-09,D01,L04,Advance settlement,Medium,Illustrative control observation 082; review supporting documentation and evidence.,E0076,2025-06-08,In progress,
+AUD0083,2026-03-23,D03,L01,Bank reconciliation,High,Illustrative control observation 083; review supporting documentation and evidence.,E0029,2026-04-22,Resolved,2026-04-11
+AUD0084,2026-02-11,D06,L05,Advance settlement,High,Illustrative control observation 084; review supporting documentation and evidence.,E0011,2026-03-13,Resolved,2026-02-19
+AUD0085,2025-06-20,D02,L04,Voucher documentation,Medium,Illustrative control observation 085; review supporting documentation and evidence.,E0023,2025-07-20,Open,
+AUD0086,2026-01-31,D03,L03,Budget control,Medium,Illustrative control observation 086; review supporting documentation and evidence.,E0144,2026-03-02,Open,
+AUD0087,2025-12-28,D07,L03,Invoice verification,Medium,Illustrative control observation 087; review supporting documentation and evidence.,E0011,2026-01-27,Open,
+AUD0088,2025-10-27,D05,L01,Budget control,Low,Illustrative control observation 088; review supporting documentation and evidence.,E0078,2025-11-26,In progress,
+AUD0089,2025-05-23,D01,L04,Advance settlement,Medium,Illustrative control observation 089; review supporting documentation and evidence.,E0096,2025-06-22,Resolved,2025-06-03
+AUD0090,2025-06-27,D03,L04,Voucher documentation,Low,Illustrative control observation 090; review supporting documentation and evidence.,E0061,2025-07-27,In progress,
+AUD0091,2025-07-13,D03,L01,Budget control,High,Illustrative control observation 091; review supporting documentation and evidence.,E0138,2025-08-12,In progress,
+AUD0092,2025-08-27,D04,L02,Voucher documentation,High,Illustrative control observation 092; review supporting documentation and evidence.,E0089,2025-09-26,Open,
+AUD0093,2026-03-29,D02,L04,Data quality,Medium,Illustrative control observation 093; review supporting documentation and evidence.,E0121,2026-04-28,Resolved,2026-05-02
+AUD0094,2025-05-29,D02,L01,Voucher documentation,Medium,Illustrative control observation 094; review supporting documentation and evidence.,E0045,2025-06-28,Resolved,2025-06-07
+AUD0095,2025-04-13,D07,L03,Data quality,Low,Illustrative control observation 095; review supporting documentation and evidence.,E0020,2025-05-13,Resolved,2025-04-27
+AUD0096,2025-10-09,D02,L03,Budget control,Medium,Illustrative control observation 096; review supporting documentation and evidence.,E0126,2025-11-08,In progress,
+AUD0097,2026-03-19,D02,L02,Data quality,Medium,Illustrative control observation 097; review supporting documentation and evidence.,E0088,2026-04-18,Resolved,2026-04-22
+AUD0098,2025-04-05,D07,L03,Bank reconciliation,Low,Illustrative control observation 098; review supporting documentation and evidence.,E0007,2025-05-05,In progress,
+AUD0099,2025-08-07,D03,L03,Voucher documentation,High,Illustrative control observation 099; review supporting documentation and evidence.,E0086,2025-09-06,Open,
+AUD0100,2025-08-24,D02,L01,Advance settlement,High,Illustrative control observation 100; review supporting documentation and evidence.,E0103,2025-09-23,Open,
+AUD0101,2025-10-28,D01,L05,Budget control,Low,Illustrative control observation 101; review supporting documentation and evidence.,E0003,2025-11-27,Open,
+AUD0102,2026-02-16,D03,L02,Budget control,Medium,Illustrative control observation 102; review supporting documentation and evidence.,E0120,2026-03-18,Resolved,2026-03-12
+AUD0103,2025-06-10,D01,L04,Data quality,Medium,Illustrative control observation 103; review supporting documentation and evidence.,E0104,2025-07-10,Open,
+AUD0104,2025-08-01,D08,L04,Budget control,High,Illustrative control observation 104; review supporting documentation and evidence.,E0099,2025-08-31,Resolved,2025-08-23
+AUD0105,2026-02-03,D03,L03,Budget control,High,Illustrative control observation 105; review supporting documentation and evidence.,E0064,2026-03-05,In progress,
+AUD0106,2025-04-27,D02,L02,Data quality,Low,Illustrative control observation 106; review supporting documentation and evidence.,E0141,2025-05-27,Resolved,2025-05-08
+AUD0107,2025-10-24,D04,L03,Bank reconciliation,Low,Illustrative control observation 107; review supporting documentation and evidence.,E0118,2025-11-23,In progress,
+AUD0108,2025-05-11,D05,L02,Advance settlement,Low,Illustrative control observation 108; review supporting documentation and evidence.,E0129,2025-06-10,In progress,
+AUD0109,2025-08-15,D04,L04,Bank reconciliation,Medium,Illustrative control observation 109; review supporting documentation and evidence.,E0071,2025-09-14,Open,
+AUD0110,2025-04-28,D06,L03,Voucher documentation,High,Illustrative control observation 110; review supporting documentation and evidence.,E0143,2025-05-28,Resolved,2025-05-30
+AUD0111,2026-03-24,D03,L02,Advance settlement,Medium,Illustrative control observation 111; review supporting documentation and evidence.,E0025,2026-04-23,In progress,
+AUD0112,2026-01-24,D06,L04,Budget control,High,Illustrative control observation 112; review supporting documentation and evidence.,E0022,2026-02-23,Resolved,2026-02-10
+AUD0113,2025-12-05,D03,L03,Bank reconciliation,Medium,Illustrative control observation 113; review supporting documentation and evidence.,E0092,2026-01-04,In progress,
+AUD0114,2025-09-20,D06,L02,Invoice verification,Low,Illustrative control observation 114; review supporting documentation and evidence.,E0025,2025-10-20,Resolved,2025-10-04
+AUD0115,2025-08-21,D05,L02,Advance settlement,High,Illustrative control observation 115; review supporting documentation and evidence.,E0147,2025-09-20,Resolved,2025-09-22
+AUD0116,2025-06-07,D08,L05,Bank reconciliation,High,Illustrative control observation 116; review supporting documentation and evidence.,E0016,2025-07-07,In progress,
+AUD0117,2025-08-01,D07,L04,Data quality,High,Illustrative control observation 117; review supporting documentation and evidence.,E0014,2025-08-31,Open,
+AUD0118,2025-05-14,D03,L04,Voucher documentation,High,Illustrative control observation 118; review supporting documentation and evidence.,E0076,2025-06-13,Open,
+AUD0119,2025-08-12,D05,L05,Budget control,Low,Illustrative control observation 119; review supporting documentation and evidence.,E0135,2025-09-11,Resolved,2025-08-18
+AUD0120,2026-02-27,D07,L01,Budget control,Medium,Illustrative control observation 120; review supporting documentation and evidence.,E0073,2026-03-29,Open,
+AUD0121,2025-06-25,D01,L05,Budget control,High,Illustrative control observation 121; review supporting documentation and evidence.,E0089,2025-07-25,Open,
+AUD0122,2025-12-07,D07,L03,Data quality,Low,Illustrative control observation 122; review supporting documentation and evidence.,E0031,2026-01-06,Open,
+AUD0123,2026-03-14,D02,L02,Advance settlement,Low,Illustrative control observation 123; review supporting documentation and evidence.,E0068,2026-04-13,Resolved,2026-03-21
+AUD0124,2025-06-13,D03,L05,Invoice verification,Medium,Illustrative control observation 124; review supporting documentation and evidence.,E0099,2025-07-13,Resolved,2025-07-08
+AUD0125,2026-02-15,D02,L01,Voucher documentation,Low,Illustrative control observation 125; review supporting documentation and evidence.,E0073,2026-03-17,In progress,
+AUD0126,2025-07-28,D01,L04,Bank reconciliation,Medium,Illustrative control observation 126; review supporting documentation and evidence.,E0099,2025-08-27,Resolved,2025-08-15
+AUD0127,2025-07-22,D08,L01,Bank reconciliation,High,Illustrative control observation 127; review supporting documentation and evidence.,E0069,2025-08-21,Resolved,2025-08-06
+AUD0128,2025-11-21,D07,L03,Bank reconciliation,Low,Illustrative control observation 128; review supporting documentation and evidence.,E0129,2025-12-21,Resolved,2025-12-07
+AUD0129,2025-06-09,D05,L02,Invoice verification,High,Illustrative control observation 129; review supporting documentation and evidence.,E0122,2025-07-09,Open,
+AUD0130,2025-05-15,D02,L01,Invoice verification,Medium,Illustrative control observation 130; review supporting documentation and evidence.,E0129,2025-06-14,Resolved,2025-06-15
+AUD0131,2025-08-14,D05,L03,Data quality,Medium,Illustrative control observation 131; review supporting documentation and evidence.,E0047,2025-09-13,Resolved,2025-08-22
+AUD0132,2026-01-30,D05,L05,Voucher documentation,High,Illustrative control observation 132; review supporting documentation and evidence.,E0100,2026-03-01,In progress,
+AUD0133,2025-09-04,D07,L02,Bank reconciliation,Medium,Illustrative control observation 133; review supporting documentation and evidence.,E0030,2025-10-04,Resolved,2025-10-05
+AUD0134,2025-10-12,D07,L04,Bank reconciliation,Low,Illustrative control observation 134; review supporting documentation and evidence.,E0068,2025-11-11,In progress,
+AUD0135,2025-12-06,D01,L03,Bank reconciliation,High,Illustrative control observation 135; review supporting documentation and evidence.,E0128,2026-01-05,Resolved,2026-01-06
+AUD0136,2026-01-06,D06,L02,Invoice verification,High,Illustrative control observation 136; review supporting documentation and evidence.,E0132,2026-02-05,Open,
+AUD0137,2025-10-13,D06,L03,Advance settlement,High,Illustrative control observation 137; review supporting documentation and evidence.,E0031,2025-11-12,In progress,
+AUD0138,2026-01-05,D01,L04,Advance settlement,Low,Illustrative control observation 138; review supporting documentation and evidence.,E0074,2026-02-04,Resolved,2026-01-14
+AUD0139,2026-03-12,D03,L05,Data quality,Medium,Illustrative control observation 139; review supporting documentation and evidence.,E0076,2026-04-11,In progress,
+AUD0140,2025-10-21,D03,L03,Invoice verification,Medium,Illustrative control observation 140; review supporting documentation and evidence.,E0043,2025-11-20,Open,
+AUD0141,2025-08-06,D01,L01,Voucher documentation,Medium,Illustrative control observation 141; review supporting documentation and evidence.,E0082,2025-09-05,In progress,
+AUD0142,2025-08-30,D05,L05,Voucher documentation,High,Illustrative control observation 142; review supporting documentation and evidence.,E0101,2025-09-29,Resolved,2025-09-10
+AUD0143,2026-01-11,D06,L04,Invoice verification,Low,Illustrative control observation 143; review supporting documentation and evidence.,E0046,2026-02-10,In progress,
+AUD0144,2025-11-15,D04,L04,Voucher documentation,High,Illustrative control observation 144; review supporting documentation and evidence.,E0059,2025-12-15,Resolved,2025-12-21
+AUD0145,2025-04-22,D06,L04,Budget control,Medium,Illustrative control observation 145; review supporting documentation and evidence.,E0100,2025-05-22,Resolved,2025-05-23
+AUD0146,2025-11-11,D03,L02,Data quality,Medium,Illustrative control observation 146; review supporting documentation and evidence.,E0120,2025-12-11,Resolved,2025-12-12
+AUD0147,2025-09-01,D01,L02,Bank reconciliation,High,Illustrative control observation 147; review supporting documentation and evidence.,E0020,2025-10-01,In progress,
+AUD0148,2025-10-18,D06,L05,Bank reconciliation,Medium,Illustrative control observation 148; review supporting documentation and evidence.,E0150,2025-11-17,Open,
+AUD0149,2025-09-23,D07,L05,Data quality,Low,Illustrative control observation 149; review supporting documentation and evidence.,E0076,2025-10-23,Open,
+AUD0150,2025-04-05,D02,L04,Bank reconciliation,High,Illustrative control observation 150; review supporting documentation and evidence.,E0091,2025-05-05,In progress,

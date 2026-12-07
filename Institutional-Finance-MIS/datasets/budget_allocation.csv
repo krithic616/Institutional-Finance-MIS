@@ -1,0 +1,241 @@
+﻿budget_id,financial_year,department_id,location_id,category,approved_budget_inr
+B0001,2025-2026,D01,L01,Salaries and allowances,12960000.0
+B0002,2025-2026,D01,L01,Scientific equipment,3456000.0
+B0003,2025-2026,D01,L01,Laboratory consumables,1566000.0
+B0004,2025-2026,D01,L01,Research expenditure,2484000.0
+B0005,2025-2026,D01,L01,Office administration,918000.0
+B0006,2025-2026,D01,L01,Travel expenditure,1242000.0
+B0007,2025-2026,D01,L02,Salaries and allowances,13440000.0
+B0008,2025-2026,D01,L02,Scientific equipment,3584000.0
+B0009,2025-2026,D01,L02,Laboratory consumables,1624000.0
+B0010,2025-2026,D01,L02,Research expenditure,2576000.0
+B0011,2025-2026,D01,L02,Office administration,952000.0
+B0012,2025-2026,D01,L02,Travel expenditure,1288000.0
+B0013,2025-2026,D01,L03,Salaries and allowances,12000000.0
+B0014,2025-2026,D01,L03,Scientific equipment,3200000.0
+B0015,2025-2026,D01,L03,Laboratory consumables,1450000.0
+B0016,2025-2026,D01,L03,Research expenditure,2300000.0
+B0017,2025-2026,D01,L03,Office administration,850000.0
+B0018,2025-2026,D01,L03,Travel expenditure,1150000.0
+B0019,2025-2026,D01,L04,Salaries and allowances,12480000.0
+B0020,2025-2026,D01,L04,Scientific equipment,3328000.0
+B0021,2025-2026,D01,L04,Laboratory consumables,1508000.0
+B0022,2025-2026,D01,L04,Research expenditure,2392000.0
+B0023,2025-2026,D01,L04,Office administration,884000.0
+B0024,2025-2026,D01,L04,Travel expenditure,1196000.0
+B0025,2025-2026,D01,L05,Salaries and allowances,12960000.0
+B0026,2025-2026,D01,L05,Scientific equipment,3456000.0
+B0027,2025-2026,D01,L05,Laboratory consumables,1566000.0
+B0028,2025-2026,D01,L05,Research expenditure,2484000.0
+B0029,2025-2026,D01,L05,Office administration,918000.0
+B0030,2025-2026,D01,L05,Travel expenditure,1242000.0
+B0031,2025-2026,D02,L01,Salaries and allowances,13440000.0
+B0032,2025-2026,D02,L01,Scientific equipment,3584000.0
+B0033,2025-2026,D02,L01,Laboratory consumables,1624000.0
+B0034,2025-2026,D02,L01,Research expenditure,2576000.0
+B0035,2025-2026,D02,L01,Office administration,952000.0
+B0036,2025-2026,D02,L01,Travel expenditure,1288000.0
+B0037,2025-2026,D02,L02,Salaries and allowances,12000000.0
+B0038,2025-2026,D02,L02,Scientific equipment,3200000.0
+B0039,2025-2026,D02,L02,Laboratory consumables,1450000.0
+B0040,2025-2026,D02,L02,Research expenditure,2300000.0
+B0041,2025-2026,D02,L02,Office administration,850000.0
+B0042,2025-2026,D02,L02,Travel expenditure,1150000.0
+B0043,2025-2026,D02,L03,Salaries and allowances,12480000.0
+B0044,2025-2026,D02,L03,Scientific equipment,3328000.0
+B0045,2025-2026,D02,L03,Laboratory consumables,1508000.0
+B0046,2025-2026,D02,L03,Research expenditure,2392000.0
+B0047,2025-2026,D02,L03,Office administration,884000.0
+B0048,2025-2026,D02,L03,Travel expenditure,1196000.0
+B0049,2025-2026,D02,L04,Salaries and allowances,12960000.0
+B0050,2025-2026,D02,L04,Scientific equipment,3456000.0
+B0051,2025-2026,D02,L04,Laboratory consumables,1566000.0
+B0052,2025-2026,D02,L04,Research expenditure,2484000.0
+B0053,2025-2026,D02,L04,Office administration,918000.0
+B0054,2025-2026,D02,L04,Travel expenditure,1242000.0
+B0055,2025-2026,D02,L05,Salaries and allowances,13440000.0
+B0056,2025-2026,D02,L05,Scientific equipment,3584000.0
+B0057,2025-2026,D02,L05,Laboratory consumables,1624000.0
+B0058,2025-2026,D02,L05,Research expenditure,2576000.0
+B0059,2025-2026,D02,L05,Office administration,952000.0
+B0060,2025-2026,D02,L05,Travel expenditure,1288000.0
+B0061,2025-2026,D03,L01,Salaries and allowances,12000000.0
+B0062,2025-2026,D03,L01,Scientific equipment,3200000.0
+B0063,2025-2026,D03,L01,Laboratory consumables,1450000.0
+B0064,2025-2026,D03,L01,Research expenditure,2300000.0
+B0065,2025-2026,D03,L01,Office administration,850000.0
+B0066,2025-2026,D03,L01,Travel expenditure,1150000.0
+B0067,2025-2026,D03,L02,Salaries and allowances,12480000.0
+B0068,2025-2026,D03,L02,Scientific equipment,3328000.0
+B0069,2025-2026,D03,L02,Laboratory consumables,1508000.0
+B0070,2025-2026,D03,L02,Research expenditure,2392000.0
+B0071,2025-2026,D03,L02,Office administration,884000.0
+B0072,2025-2026,D03,L02,Travel expenditure,1196000.0
+B0073,2025-2026,D03,L03,Salaries and allowances,12960000.0
+B0074,2025-2026,D03,L03,Scientific equipment,3456000.0
+B0075,2025-2026,D03,L03,Laboratory consumables,1566000.0
+B0076,2025-2026,D03,L03,Research expenditure,2484000.0
+B0077,2025-2026,D03,L03,Office administration,918000.0
+B0078,2025-2026,D03,L03,Travel expenditure,1242000.0
+B0079,2025-2026,D03,L04,Salaries and allowances,13440000.0
+B0080,2025-2026,D03,L04,Scientific equipment,3584000.0
+B0081,2025-2026,D03,L04,Laboratory consumables,1624000.0
+B0082,2025-2026,D03,L04,Research expenditure,2576000.0
+B0083,2025-2026,D03,L04,Office administration,952000.0
+B0084,2025-2026,D03,L04,Travel expenditure,1288000.0
+B0085,2025-2026,D03,L05,Salaries and allowances,12000000.0
+B0086,2025-2026,D03,L05,Scientific equipment,3200000.0
+B0087,2025-2026,D03,L05,Laboratory consumables,1450000.0
+B0088,2025-2026,D03,L05,Research expenditure,2300000.0
+B0089,2025-2026,D03,L05,Office administration,850000.0
+B0090,2025-2026,D03,L05,Travel expenditure,1150000.0
+B0091,2025-2026,D04,L01,Salaries and allowances,12480000.0
+B0092,2025-2026,D04,L01,Scientific equipment,3328000.0
+B0093,2025-2026,D04,L01,Laboratory consumables,1508000.0
+B0094,2025-2026,D04,L01,Research expenditure,2392000.0
+B0095,2025-2026,D04,L01,Office administration,884000.0
+B0096,2025-2026,D04,L01,Travel expenditure,1196000.0
+B0097,2025-2026,D04,L02,Salaries and allowances,12960000.0
+B0098,2025-2026,D04,L02,Scientific equipment,3456000.0
+B0099,2025-2026,D04,L02,Laboratory consumables,1566000.0
+B0100,2025-2026,D04,L02,Research expenditure,2484000.0
+B0101,2025-2026,D04,L02,Office administration,918000.0
+B0102,2025-2026,D04,L02,Travel expenditure,1242000.0
+B0103,2025-2026,D04,L03,Salaries and allowances,13440000.0
+B0104,2025-2026,D04,L03,Scientific equipment,3584000.0
+B0105,2025-2026,D04,L03,Laboratory consumables,1624000.0
+B0106,2025-2026,D04,L03,Research expenditure,2576000.0
+B0107,2025-2026,D04,L03,Office administration,952000.0
+B0108,2025-2026,D04,L03,Travel expenditure,1288000.0
+B0109,2025-2026,D04,L04,Salaries and allowances,12000000.0
+B0110,2025-2026,D04,L04,Scientific equipment,3200000.0
+B0111,2025-2026,D04,L04,Laboratory consumables,1450000.0
+B0112,2025-2026,D04,L04,Research expenditure,2300000.0
+B0113,2025-2026,D04,L04,Office administration,850000.0
+B0114,2025-2026,D04,L04,Travel expenditure,1150000.0
+B0115,2025-2026,D04,L05,Salaries and allowances,12480000.0
+B0116,2025-2026,D04,L05,Scientific equipment,3328000.0
+B0117,2025-2026,D04,L05,Laboratory consumables,1508000.0
+B0118,2025-2026,D04,L05,Research expenditure,2392000.0
+B0119,2025-2026,D04,L05,Office administration,884000.0
+B0120,2025-2026,D04,L05,Travel expenditure,1196000.0
+B0121,2025-2026,D05,L01,Salaries and allowances,12960000.0
+B0122,2025-2026,D05,L01,Scientific equipment,3456000.0
+B0123,2025-2026,D05,L01,Laboratory consumables,1566000.0
+B0124,2025-2026,D05,L01,Research expenditure,2484000.0
+B0125,2025-2026,D05,L01,Office administration,918000.0
+B0126,2025-2026,D05,L01,Travel expenditure,1242000.0
+B0127,2025-2026,D05,L02,Salaries and allowances,13440000.0
+B0128,2025-2026,D05,L02,Scientific equipment,3584000.0
+B0129,2025-2026,D05,L02,Laboratory consumables,1624000.0
+B0130,2025-2026,D05,L02,Research expenditure,2576000.0
+B0131,2025-2026,D05,L02,Office administration,952000.0
+B0132,2025-2026,D05,L02,Travel expenditure,1288000.0
+B0133,2025-2026,D05,L03,Salaries and allowances,12000000.0
+B0134,2025-2026,D05,L03,Scientific equipment,3200000.0
+B0135,2025-2026,D05,L03,Laboratory consumables,1450000.0
+B0136,2025-2026,D05,L03,Research expenditure,2300000.0
+B0137,2025-2026,D05,L03,Office administration,850000.0
+B0138,2025-2026,D05,L03,Travel expenditure,1150000.0
+B0139,2025-2026,D05,L04,Salaries and allowances,12480000.0
+B0140,2025-2026,D05,L04,Scientific equipment,3328000.0
+B0141,2025-2026,D05,L04,Laboratory consumables,1508000.0
+B0142,2025-2026,D05,L04,Research expenditure,2392000.0
+B0143,2025-2026,D05,L04,Office administration,884000.0
+B0144,2025-2026,D05,L04,Travel expenditure,1196000.0
+B0145,2025-2026,D05,L05,Salaries and allowances,12960000.0
+B0146,2025-2026,D05,L05,Scientific equipment,3456000.0
+B0147,2025-2026,D05,L05,Laboratory consumables,1566000.0
+B0148,2025-2026,D05,L05,Research expenditure,2484000.0
+B0149,2025-2026,D05,L05,Office administration,918000.0
+B0150,2025-2026,D05,L05,Travel expenditure,1242000.0
+B0151,2025-2026,D06,L01,Salaries and allowances,13440000.0
+B0152,2025-2026,D06,L01,Scientific equipment,3584000.0
+B0153,2025-2026,D06,L01,Laboratory consumables,1624000.0
+B0154,2025-2026,D06,L01,Research expenditure,2576000.0
+B0155,2025-2026,D06,L01,Office administration,952000.0
+B0156,2025-2026,D06,L01,Travel expenditure,1288000.0
+B0157,2025-2026,D06,L02,Salaries and allowances,12000000.0
+B0158,2025-2026,D06,L02,Scientific equipment,3200000.0
+B0159,2025-2026,D06,L02,Laboratory consumables,1450000.0
+B0160,2025-2026,D06,L02,Research expenditure,2300000.0
+B0161,2025-2026,D06,L02,Office administration,850000.0
+B0162,2025-2026,D06,L02,Travel expenditure,1150000.0
+B0163,2025-2026,D06,L03,Salaries and allowances,12480000.0
+B0164,2025-2026,D06,L03,Scientific equipment,3328000.0
+B0165,2025-2026,D06,L03,Laboratory consumables,1508000.0
+B0166,2025-2026,D06,L03,Research expenditure,2392000.0
+B0167,2025-2026,D06,L03,Office administration,884000.0
+B0168,2025-2026,D06,L03,Travel expenditure,1196000.0
+B0169,2025-2026,D06,L04,Salaries and allowances,12960000.0
+B0170,2025-2026,D06,L04,Scientific equipment,3456000.0
+B0171,2025-2026,D06,L04,Laboratory consumables,1566000.0
+B0172,2025-2026,D06,L04,Research expenditure,2484000.0
+B0173,2025-2026,D06,L04,Office administration,918000.0
+B0174,2025-2026,D06,L04,Travel expenditure,1242000.0
+B0175,2025-2026,D06,L05,Salaries and allowances,13440000.0
+B0176,2025-2026,D06,L05,Scientific equipment,3584000.0
+B0177,2025-2026,D06,L05,Laboratory consumables,1624000.0
+B0178,2025-2026,D06,L05,Research expenditure,2576000.0
+B0179,2025-2026,D06,L05,Office administration,952000.0
+B0180,2025-2026,D06,L05,Travel expenditure,1288000.0
+B0181,2025-2026,D07,L01,Salaries and allowances,12000000.0
+B0182,2025-2026,D07,L01,Scientific equipment,3200000.0
+B0183,2025-2026,D07,L01,Laboratory consumables,1450000.0
+B0184,2025-2026,D07,L01,Research expenditure,2300000.0
+B0185,2025-2026,D07,L01,Office administration,850000.0
+B0186,2025-2026,D07,L01,Travel expenditure,1150000.0
+B0187,2025-2026,D07,L02,Salaries and allowances,12480000.0
+B0188,2025-2026,D07,L02,Scientific equipment,3328000.0
+B0189,2025-2026,D07,L02,Laboratory consumables,1508000.0
+B0190,2025-2026,D07,L02,Research expenditure,2392000.0
+B0191,2025-2026,D07,L02,Office administration,884000.0
+B0192,2025-2026,D07,L02,Travel expenditure,1196000.0
+B0193,2025-2026,D07,L03,Salaries and allowances,12960000.0
+B0194,2025-2026,D07,L03,Scientific equipment,3456000.0
+B0195,2025-2026,D07,L03,Laboratory consumables,1566000.0
+B0196,2025-2026,D07,L03,Research expenditure,2484000.0
+B0197,2025-2026,D07,L03,Office administration,918000.0
+B0198,2025-2026,D07,L03,Travel expenditure,1242000.0
+B0199,2025-2026,D07,L04,Salaries and allowances,13440000.0
+B0200,2025-2026,D07,L04,Scientific equipment,3584000.0
+B0201,2025-2026,D07,L04,Laboratory consumables,1624000.0
+B0202,2025-2026,D07,L04,Research expenditure,2576000.0
+B0203,2025-2026,D07,L04,Office administration,952000.0
+B0204,2025-2026,D07,L04,Travel expenditure,1288000.0
+B0205,2025-2026,D07,L05,Salaries and allowances,12000000.0
+B0206,2025-2026,D07,L05,Scientific equipment,3200000.0
+B0207,2025-2026,D07,L05,Laboratory consumables,1450000.0
+B0208,2025-2026,D07,L05,Research expenditure,2300000.0
+B0209,2025-2026,D07,L05,Office administration,850000.0
+B0210,2025-2026,D07,L05,Travel expenditure,1150000.0
+B0211,2025-2026,D08,L01,Salaries and allowances,12480000.0
+B0212,2025-2026,D08,L01,Scientific equipment,3328000.0
+B0213,2025-2026,D08,L01,Laboratory consumables,1508000.0
+B0214,2025-2026,D08,L01,Research expenditure,2392000.0
+B0215,2025-2026,D08,L01,Office administration,884000.0
+B0216,2025-2026,D08,L01,Travel expenditure,1196000.0
+B0217,2025-2026,D08,L02,Salaries and allowances,12960000.0
+B0218,2025-2026,D08,L02,Scientific equipment,3456000.0
+B0219,2025-2026,D08,L02,Laboratory consumables,1566000.0
+B0220,2025-2026,D08,L02,Research expenditure,2484000.0
+B0221,2025-2026,D08,L02,Office administration,918000.0
+B0222,2025-2026,D08,L02,Travel expenditure,1242000.0
+B0223,2025-2026,D08,L03,Salaries and allowances,13440000.0
+B0224,2025-2026,D08,L03,Scientific equipment,3584000.0
+B0225,2025-2026,D08,L03,Laboratory consumables,1624000.0
+B0226,2025-2026,D08,L03,Research expenditure,2576000.0
+B0227,2025-2026,D08,L03,Office administration,952000.0
+B0228,2025-2026,D08,L03,Travel expenditure,1288000.0
+B0229,2025-2026,D08,L04,Salaries and allowances,12000000.0
+B0230,2025-2026,D08,L04,Scientific equipment,3200000.0
+B0231,2025-2026,D08,L04,Laboratory consumables,1450000.0
+B0232,2025-2026,D08,L04,Research expenditure,2300000.0
+B0233,2025-2026,D08,L04,Office administration,850000.0
+B0234,2025-2026,D08,L04,Travel expenditure,1150000.0
+B0235,2025-2026,D08,L05,Salaries and allowances,12480000.0
+B0236,2025-2026,D08,L05,Scientific equipment,3328000.0
+B0237,2025-2026,D08,L05,Laboratory consumables,1508000.0
+B0238,2025-2026,D08,L05,Research expenditure,2392000.0
+B0239,2025-2026,D08,L05,Office administration,884000.0
+B0240,2025-2026,D08,L05,Travel expenditure,1196000.0

@@ -1,0 +1,151 @@
+erDiagram
+  DEPARTMENTS ||--o{ EMPLOYEES : employs
+  LOCATIONS o|--o{ EMPLOYEES : assigned
+  EMPLOYEES o|--o{ EMPLOYEES : manages
+  LOCATIONS o|--o{ SUPPLIERS : based_at
+  ACCOUNTS o|--o{ ACCOUNTS : parent_of
+  JOURNALS ||--|{ JOURNAL_LINES : contains
+  ACCOUNTS ||--o{ JOURNAL_LINES : posts_to
+  DEPARTMENTS o|--o{ JOURNAL_LINES : attributed_to
+  LOCATIONS o|--o{ JOURNAL_LINES : attributed_to
+  DEPARTMENTS ||--o{ BUDGETS : owns
+  ACCOUNTS ||--o{ BUDGETS : budgeted_for
+  LOCATIONS o|--o{ BUDGETS : scoped_to
+  BUDGETS ||--o{ BUDGET_REVISIONS : revised_by
+  EMPLOYEES o|--o{ BUDGET_REVISIONS : approves
+  SUPPLIERS ||--o{ INVOICES : issues
+  DEPARTMENTS ||--o{ INVOICES : charged_to
+  LOCATIONS o|--o{ INVOICES : incurred_at
+  SUPPLIERS o|--o{ PAYMENT_VOUCHERS : paid_to
+  INVOICES o|--o{ PAYMENT_VOUCHERS : settled_by
+  DEPARTMENTS ||--o{ PAYMENT_VOUCHERS : charged_to
+  DEPARTMENTS o|--o{ RECEIPT_VOUCHERS : credited_to
+  ACCOUNTS o|--o{ RECEIPT_VOUCHERS : credited_to
+  ACCOUNTS ||--o{ BANK_TRANSACTIONS : held_in
+  PAYMENT_VOUCHERS o|--o{ BANK_TRANSACTIONS : matched
+  RECEIPT_VOUCHERS o|--o{ BANK_TRANSACTIONS : matched
+  EMPLOYEES ||--o{ ADVANCES : receives
+  DEPARTMENTS ||--o{ ADVANCES : issued_by
+  ADVANCES ||--o{ SETTLEMENTS : settled_by
+  EMPLOYEES ||--o{ REIMBURSEMENTS : claims
+  DEPARTMENTS ||--o{ REIMBURSEMENTS : charged_to
+  EMPLOYEES o|--o{ REIMBURSEMENTS : approves
+  PAYMENT_VOUCHERS o|--o{ REIMBURSEMENTS : pays
+  DEPARTMENTS ||--o{ PETTY_CASH : records
+  EMPLOYEES ||--o{ PETTY_CASH : custodian
+  DEPARTMENTS o|--o{ AUDIT_OBSERVATIONS : reviewed
+  EMPLOYEES o|--o{ AUDIT_OBSERVATIONS : owns
+
+  DEPARTMENTS {
+    int department_id PK
+    text department_code UK
+    text department_name
+  }
+  LOCATIONS {
+    int location_id PK
+    text location_code UK
+    text location_name
+  }
+  EMPLOYEES {
+    int employee_id PK
+    text employee_code UK
+    int department_id FK
+    int location_id FK
+    int manager_id FK
+  }
+  SUPPLIERS {
+    int supplier_id PK
+    text supplier_code UK
+    text legal_name
+    int location_id FK
+  }
+  ACCOUNTS {
+    int account_id PK
+    text account_code UK
+    text account_type
+    int parent_account_id FK
+  }
+  JOURNALS {
+    int journal_id PK
+    text journal_number UK
+    text journal_date
+    text status
+  }
+  JOURNAL_LINES {
+    int journal_line_id PK
+    int journal_id FK
+    int account_id FK
+    int debit_paise
+    int credit_paise
+  }
+  BUDGETS {
+    int budget_id PK
+    text budget_code UK
+    text fiscal_year
+    int department_id FK
+    int account_id FK
+    int original_amount_paise
+  }
+  BUDGET_REVISIONS {
+    int revision_id PK
+    int budget_id FK
+    int revision_number
+    int revised_amount_paise
+  }
+  INVOICES {
+    int invoice_id PK
+    int supplier_id FK
+    int department_id FK
+    int amount_paise
+    int tax_paise
+    text status
+  }
+  PAYMENT_VOUCHERS {
+    int payment_voucher_id PK
+    text voucher_number UK
+    int invoice_id FK
+    int amount_paise
+  }
+  RECEIPT_VOUCHERS {
+    int receipt_voucher_id PK
+    text voucher_number UK
+    int amount_paise
+  }
+  BANK_TRANSACTIONS {
+    int bank_transaction_id PK
+    int account_id FK
+    int matched_payment_voucher_id FK
+    int matched_receipt_voucher_id FK
+    int amount_paise
+  }
+  ADVANCES {
+    int advance_id PK
+    int employee_id FK
+    int amount_paise
+    text status
+  }
+  SETTLEMENTS {
+    int settlement_id PK
+    int advance_id FK
+    int amount_paise
+  }
+  REIMBURSEMENTS {
+    int reimbursement_id PK
+    int employee_id FK
+    int payment_voucher_id FK
+    int amount_paise
+    text status
+  }
+  PETTY_CASH {
+    int petty_cash_id PK
+    int custodian_employee_id FK
+    int amount_paise
+    text transaction_type
+  }
+  AUDIT_OBSERVATIONS {
+    int observation_id PK
+    int department_id FK
+    int owner_employee_id FK
+    text risk_level
+    text status
+  }

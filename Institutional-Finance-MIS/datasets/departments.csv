@@ -1,0 +1,9 @@
+﻿department_id,department_name,active
+D01,Astrophysics,Yes
+D02,Astronomy & Astrophysics,Yes
+D03,Instrumentation,Yes
+D04,Optical Astronomy,Yes
+D05,Theoretical Physics,Yes
+D06,Observational Facilities,Yes
+D07,Computing & Data,Yes
+D08,Administration,Yes

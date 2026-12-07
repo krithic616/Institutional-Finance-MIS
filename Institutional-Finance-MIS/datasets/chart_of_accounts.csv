@@ -1,0 +1,61 @@
+﻿account_code,account_name,account_type,normal_balance,category
+1000,Main Bank,Asset,Debit,Main Bank
+1010,Operating Bank,Asset,Debit,Operating Bank
+1020,Petty Cash,Asset,Debit,Petty Cash
+1100,Accounts Receivable,Asset,Debit,Accounts Receivable
+1200,Employee Advances,Asset,Debit,Employee Advances
+1500,Scientific Equipment,Asset,Debit,Scientific Equipment
+1510,Computer Equipment,Asset,Debit,Computer Equipment
+2000,Accounts Payable,Liability,Credit,Accounts Payable
+2100,Accrued Expenses,Liability,Credit,Accrued Expenses
+3000,Opening/Accumulated Fund,Equity,Credit,Opening/Accumulated Fund
+4000,Research Grants,Income,Credit,Research Grants
+4010,Other Receipts,Income,Credit,Other Receipts
+5000,Salaries and Allowances,Expense,Debit,Salaries and Allowances
+5010,Scientific Equipment Expense,Expense,Debit,Scientific Equipment Expense
+5020,Laboratory Consumables,Expense,Debit,Laboratory Consumables
+5030,Research Expenditure,Expense,Debit,Research Expenditure
+5040,Computer Equipment Expense,Expense,Debit,Computer Equipment Expense
+5050,Office Administration,Expense,Debit,Office Administration
+5060,Electricity and Utilities,Expense,Debit,Electricity and Utilities
+5070,Travel Expenditure,Expense,Debit,Travel Expenditure
+5080,Maintenance Expenditure,Expense,Debit,Maintenance Expenditure
+5090,Training and Development,Expense,Debit,Training and Development
+5100,Library Expenditure,Expense,Debit,Library Expenditure
+5110,Capital Expenditure,Expense,Debit,Capital Expenditure
+5999,Cash and bank accounts - subledger 00,Expense,Debit,Cash and bank accounts - subledger 00
+6000,Salaries and allowances - subledger 01,Asset,Debit,Salaries and allowances - subledger 01
+6001,Scientific equipment - subledger 02,Expense,Debit,Scientific equipment - subledger 02
+6002,Laboratory consumables - subledger 03,Expense,Debit,Laboratory consumables - subledger 03
+6003,Research expenditure - subledger 04,Expense,Debit,Research expenditure - subledger 04
+6004,Computer equipment - subledger 05,Asset,Debit,Computer equipment - subledger 05
+6005,Office administration - subledger 06,Expense,Debit,Office administration - subledger 06
+6006,Electricity and utilities - subledger 07,Expense,Debit,Electricity and utilities - subledger 07
+6007,Travel expenditure - subledger 08,Expense,Debit,Travel expenditure - subledger 08
+6008,Maintenance expenditure - subledger 09,Asset,Debit,Maintenance expenditure - subledger 09
+6009,Training and development - subledger 10,Expense,Debit,Training and development - subledger 10
+6010,Library expenditure - subledger 11,Expense,Debit,Library expenditure - subledger 11
+6011,Capital expenditure - subledger 12,Expense,Debit,Capital expenditure - subledger 12
+6012,Research grants - subledger 13,Asset,Debit,Research grants - subledger 13
+6013,Employee advances - subledger 14,Expense,Debit,Employee advances - subledger 14
+6014,Supplier liabilities - subledger 15,Expense,Debit,Supplier liabilities - subledger 15
+6015,Cash and bank accounts - subledger 16,Expense,Debit,Cash and bank accounts - subledger 16
+6016,Salaries and allowances - subledger 17,Asset,Debit,Salaries and allowances - subledger 17
+6017,Scientific equipment - subledger 18,Expense,Debit,Scientific equipment - subledger 18
+6018,Laboratory consumables - subledger 19,Expense,Debit,Laboratory consumables - subledger 19
+6019,Research expenditure - subledger 20,Expense,Debit,Research expenditure - subledger 20
+6020,Computer equipment - subledger 21,Asset,Debit,Computer equipment - subledger 21
+6021,Office administration - subledger 22,Expense,Debit,Office administration - subledger 22
+6022,Electricity and utilities - subledger 23,Expense,Debit,Electricity and utilities - subledger 23
+6023,Travel expenditure - subledger 24,Expense,Debit,Travel expenditure - subledger 24
+6024,Maintenance expenditure - subledger 25,Asset,Debit,Maintenance expenditure - subledger 25
+6025,Training and development - subledger 26,Expense,Debit,Training and development - subledger 26
+6026,Library expenditure - subledger 27,Expense,Debit,Library expenditure - subledger 27
+6027,Capital expenditure - subledger 28,Expense,Debit,Capital expenditure - subledger 28
+6028,Research grants - subledger 29,Asset,Debit,Research grants - subledger 29
+6029,Employee advances - subledger 30,Expense,Debit,Employee advances - subledger 30
+6030,Supplier liabilities - subledger 31,Expense,Debit,Supplier liabilities - subledger 31
+6031,Cash and bank accounts - subledger 32,Expense,Debit,Cash and bank accounts - subledger 32
+6032,Salaries and allowances - subledger 33,Asset,Debit,Salaries and allowances - subledger 33
+6033,Scientific equipment - subledger 34,Expense,Debit,Scientific equipment - subledger 34
+6034,Laboratory consumables - subledger 35,Expense,Debit,Laboratory consumables - subledger 35

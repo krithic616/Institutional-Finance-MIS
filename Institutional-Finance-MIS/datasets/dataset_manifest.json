@@ -1,0 +1,25 @@
+{
+  "seed": 20250401,
+  "financial_year": "2025-2026",
+  "counts": {
+    "departments": 8,
+    "locations": 5,
+    "employees": 150,
+    "suppliers": 75,
+    "accounts": 60,
+    "budgets": 240,
+    "journal_headers": 5000,
+    "journal_lines": 10000,
+    "supplier_invoices": 1200,
+    "payment_vouchers": 1000,
+    "receipt_vouchers": 500,
+    "bank_transactions": 2500,
+    "employee_advances": 300,
+    "advance_settlements": 100,
+    "reimbursements": 250,
+    "petty_cash": 200,
+    "audit_observations": 150
+  },
+  "money_csv": "INR rupees to 2 decimals; journal lines stored as integer paise",
+  "fictional_email_domain": "example.invalid"
+}

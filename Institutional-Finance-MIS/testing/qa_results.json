@@ -1,0 +1,134 @@
+{
+  "counts": {
+    "PASS": 20,
+    "FAIL": 0,
+    "UNVERIFIED": 5
+  },
+  "tests": [
+    {
+      "test": "SQLite integrity",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Foreign keys",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Revision requests / approved changes",
+      "status": "PASS",
+      "actual": "60 / 50"
+    },
+    {
+      "test": "All 5000 journals balance",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "40 distinct SQL queries execute",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Budget report contains 240 rows",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Budget report revised total",
+      "status": "PASS",
+      "actual": "88698317336"
+    },
+    {
+      "test": "README relative destinations",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Exactly two workbooks",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "institutional_finance_blank_template.xlsx package and sheet count",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "institutional_finance_demo.xlsx package and sheet count",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Dashboard cards and charts",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Dashboard FY journal scope",
+      "status": "PASS",
+      "actual": "9,960 matching journal lines \u00b7 showing first 100"
+    },
+    {
+      "test": "Dashboard revised budget and expense agree with SQLite",
+      "status": "PASS",
+      "actual": "{'rev': 88698317336, 'actual': 48351542180, 'budgetActual': 43639766788}"
+    },
+    {
+      "test": "Department filter",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Search empty state",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Reset",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Drill down",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Filtered CSV export",
+      "status": "PASS",
+      "actual": "2 rows"
+    },
+    {
+      "test": "Mobile document width",
+      "status": "PASS",
+      "actual": ""
+    },
+    {
+      "test": "Direct file URL navigation",
+      "status": "UNVERIFIED",
+      "actual": "See testing/limitations.md"
+    },
+    {
+      "test": "Native Excel formula recalculation and full workbook automation",
+      "status": "UNVERIFIED",
+      "actual": "See testing/limitations.md"
+    },
+    {
+      "test": "Full Word visual review and refreshed manual",
+      "status": "UNVERIFIED",
+      "actual": "See testing/limitations.md"
+    },
+    {
+      "test": "Full cross-register reconciliation and opening-inclusive balances",
+      "status": "UNVERIFIED",
+      "actual": "See testing/limitations.md"
+    },
+    {
+      "test": "Full from-scratch Office artifact regeneration",
+      "status": "UNVERIFIED",
+      "actual": "See testing/limitations.md"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Institutional Finance MIS workbook generator
+
+`generate_workbooks.py` creates the populated `institutional_finance_demo.xlsx` and clean `institutional_finance_blank_template.xlsx`, each with 34 purpose-labeled sheets. Run `python3 workbooks/generate_workbooks.py` from any directory, or run `python3 generate_project.py` for the entire project build. It uses the free `openpyxl` library and imports CSV data from `datasets/` where a matching source is mapped.
+
+The worksheets cover navigation and read-me guidance, configuration lists, chart of accounts, cost centers, projects, vendors/customers/employees, bank accounts, budgets, journal headers and lines, ledgers, trial balance, cash transactions, bank reconciliation, cash forecast, AP/AR invoices and aging, purchase orders, advances, reimbursements, payroll, fixed assets, depreciation, revenue, expenses, budget actuals, monthly MIS, tax examples, KPIs, and an audit log. Sheet labels reflect the workbook's standalone learning model and are not an exact copy of every requested sheet name.
+
+## Inputs and row capacity
+
+The generator recognizes `departments.csv`, `employees.csv`, `suppliers.csv`, `chart_of_accounts.csv`, `supplier_invoices.csv`, `journal_register.csv`, `journal_lines.csv`, `employee_advances.csv`, `reimbursements.csv`, `budget_allocation.csv`, and selected cash/audit CSVs. It maps known columns and ignores fields without a workbook counterpart. The populated workbook retains up to 10,000 source rows per sheet (rows 2–10001); registers with more rows should be split or the bounded formula/filter ranges extended in the generator. Journal paise are converted to INR rupees before being written to the workbook. Some domain fields cannot be represented in these generic sheets, so CSV exports remain the complete source of record.
+
+The blank template does not read any CSV or load any demonstration/master records. It has headers, instructions, dropdowns, formatting, and formulas that return empty strings until required inputs are supplied. The available rows and formula ranges are documented in the workbook's `Read Me` sheet.
+
+## Implemented formula scope
+
+The workbook includes a per-line debit/credit shape check, account-level debit/credit totals and closing balance, a trial-balance debit/credit split, simplified cash book and bank reconciliation measures, AP/AR outstanding and due-age calculations, advance outstanding and aging, reimbursement outstanding, purchase-order commitments, budget-versus-actual inputs, and monthly MIS formulas. These are educational examples, not a production ledger control system. The journal-line formula does not test the equality of totals across all lines in a journal; the ledger is not period/status-filtered; some workpaper tabs (including AR/AP aging, cash forecasts, payroll, fixed-asset depreciation, tax and KPI tabs) are manual input/report templates; and commitments/actuals depend on the supplied mapping and source columns. Review and reconcile each output independently before adapting it for use.
+
+Both outputs use styled headers, filters, frozen panes, selected dropdowns, conditional formatting, bounded formula capacity, and no macros, VBA, external workbook references, or paid add-ins. LibreOffice recalculation was smoke-tested with balanced sample journal lines: formula outputs updated for line validation, account ledger, and trial balance. This does not replace testing in Microsoft Excel or broader manual review.
